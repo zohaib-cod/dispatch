@@ -10,7 +10,7 @@ export default function Navbar() {
   const links = [
     { name: 'Home', href: '/' },
     { name: 'About', href: '/about' },
-    { name: 'Document', href: '/document' },
+    { name: 'Document', href: '/documents' },
     { name: 'Courses', href: '/courses' },
   ]
 
