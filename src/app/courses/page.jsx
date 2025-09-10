@@ -89,7 +89,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaWhatsapp, FaInstagram, FaTiktok } from "react-icons/fa";
 
-const whatsappNumber = "+923001234567"; // Replace with your actual WhatsApp number
+const whatsappNumber = "+923095691157"; // Replace with your actual WhatsApp number
 const whatsappLink = `https://wa.me/${whatsappNumber.replace("+", "")}`;
 
 const mainCourse = {
@@ -172,10 +172,10 @@ export default function CoursesPage() {
         <Link href={whatsappLink} target="_blank">
           <FaWhatsapp className="text-3xl text-green-600 hover:scale-110 transition" />
         </Link>
-        <Link href="https://instagram.com" target="_blank">
+        <Link href="https://www.instagram.com/pro__edge?igsh=MXRxd2t6Ym5pNzVtNA==" target="_blank">
           <FaInstagram className="text-3xl text-pink-500 hover:scale-110 transition" />
         </Link>
-        <Link href="https://tiktok.com" target="_blank">
+        <Link href="http://tiktok.com/@pro_edge4" target="_blank">
           <FaTiktok className="text-3xl text-black hover:scale-110 transition" />
         </Link>
       </div>

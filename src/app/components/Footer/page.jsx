@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { FaWhatsapp, FaInstagram, FaTiktok } from "react-icons/fa";
 
-const whatsappNumber = "+923001234567"; // Replace with your number
+const whatsappNumber = "+923095691157"; // Replace with your number
 const whatsappLink = `https://wa.me/${whatsappNumber.replace("+", "")}`;
 
 export default function Footer() {
@@ -19,10 +19,10 @@ export default function Footer() {
           <Link href={whatsappLink} target="_blank">
             <FaWhatsapp className="text-green-500 text-2xl hover:scale-110 transition" />
           </Link>
-          <Link href="https://instagram.com/yourprofile" target="_blank">
+          <Link href="https://www.instagram.com/pro__edge?igsh=MXRxd2t6Ym5pNzVtNA==" target="_blank">
             <FaInstagram className="text-pink-500 text-2xl hover:scale-110 transition" />
           </Link>
-          <Link href="https://tiktok.com/@yourprofile" target="_blank">
+          <Link href="http://tiktok.com/@pro_edge4" target="_blank">
             <FaTiktok className="text-white text-2xl hover:scale-110 transition" />
           </Link>
         </div>
